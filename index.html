@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KROVMOON | Indie Game Studio</title>
+<meta name="description" content="KROVMOON은 PC(Steam) 기반의 3D 다크 판타지 게임과 2D 픽셀 보스러시 게임을 개발하는 인디 게임 스튜디오입니다.">
+<link rel="icon" href="assets/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="header"><div class="wrap">
+  <a class="brand" href="index.html"><img src="assets/logo.jpg" alt="KROVMOON 로고">KROVMOON</a>
+  <button class="menu-btn" aria-label="메뉴 열기" aria-expanded="false">☰</button>
+  <nav class="nav" aria-label="주요 메뉴">
+    <a href="index.html" aria-current="page">홈</a>
+    <a href="about.html">스튜디오</a>
+    <a href="services.html">프로젝트</a>
+    <a class="nav-cta" href="#channels">개발일지</a>
+  </nav>
+</div></header>
+
+<main>
+<section class="hero"><div class="wrap">
+  <div>
+    <h1>어둠을 가르는<br>인디 게임을 만듭니다.</h1>
+    <p class="lead">KROVMOON은 PC(Steam) 기반의 3D 다크 판타지 게임과 2D 픽셀 보스러시 게임을 개발하는 독립 게임 스튜디오입니다.</p>
+    <div class="actions">
+      <a class="btn" href="services.html">개발 중인 게임</a>
+      <a class="btn ghost" href="about.html">스튜디오 소개</a>
+    </div>
+  </div>
+  <div class="slash-logo" role="img" aria-label="KROVMOON 블러드 이클립스 로고">
+    <div class="half a"></div><div class="half b"></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>개발 중인 타이틀</h2>
+  <p class="sec-lead">양산형 대신 확실한 손맛과 개성을 갖춘 두 개의 오리지널 타이틀을 개발하고 있습니다.</p>
+  <div class="tracks">
+    <div class="track game">
+      <h3>PROJECT 01 · 3D 다크 판타지</h3>
+      <p>중세 연금술 작업실을 무대로 한 1인칭 다크 판타지 3D 게임.</p>
+      <ul>
+        <li>1인칭 3D 다크 판타지 · 연금술 테마</li>
+        <li>2027년 2월 itch.io 무료 데모 공개 예정</li>
+        <li>Steam 상점 오픈 및 정식 출시 준비 중</li>
+      </ul>
+      <a class="more" href="services.html">프로젝트 자세히 보기</a>
+    </div>
+    <div class="track web">
+      <h3>PROJECT 02 · 2D 픽셀 보스러시</h3>
+      <p>스타일리시한 요원과 광기 어린 보스의 대결을 담은 2D 픽셀 액션.</p>
+      <ul>
+        <li>16색 수동 검수 픽셀 아트 &amp; 고해상도 컷신</li>
+        <li>과장된 키포즈와 거대 베기 중심의 타격감</li>
+        <li>2027년 6월 Steam Next Fest 출품 목표</li>
+      </ul>
+      <a class="more" href="services.html">프로젝트 자세히 보기</a>
+    </div>
+  </div>
+</div></section>
+
+<section class="band feature" id="akmagi"><div class="wrap">
+  <div class="feature-text">
+    <span class="badge">SIDE PROJECT · 앱인토스</span>
+    <h2>액막이 AI</h2>
+    <p>게임 개발과 별개로 운영 중인 토스 인앱 미니 서비스입니다. 고민을 선택하면 AI가 오늘의 액막이 문구를 부적 카드로 생성합니다.</p>
+    <ul class="points">
+      <li>별도 설치 없이 토스 앱 안에서 즉시 실행</li>
+      <li>고민별 맞춤 부적 카드와 행운 색·숫자 제공</li>
+      <li>아래 체험 화면에서 예시 결과를 바로 확인할 수 있습니다</li>
+    </ul>
+    <a class="btn ghost" href="#akmagi" data-toss-link>토스 미니앱 보기</a>
+  </div>
+  <div class="phone" aria-label="액막이 AI 체험 화면">
+    <div class="screen">
+      <form class="form">
+        <h3>오늘의 액막이</h3>
+        <p class="sub">고민을 선택하면 예시 부적 카드를 생성합니다.</p>
+        <label class="field">이름 (선택)
+          <input name="name" type="text" maxlength="10" placeholder="예: KROVMOON" autocomplete="off">
+        </label>
+        <label class="field">고민 분야
+          <select name="concern">
+            <option>연애운</option><option>금전운</option><option>취업·시험</option><option>건강</option><option>인간관계</option>
+          </select>
+        </label>
+        <p class="note">웹 체험용 예시 문구이며 실제 토스 서비스 결과와 다를 수 있습니다.</p>
+        <button class="btn" type="submit">액막이 카드 생성</button>
+      </form>
+      <div class="result">
+        <div class="talisman">
+          <span class="who"></span>
+          <span class="phrase"></span>
+          <span class="meta"><span>행운 색 <b class="lucky-color"></b></span><span>행운 숫자 <b class="lucky-num"></b></span></span>
+        </div>
+        <button class="btn ghost again" type="button">다시 해보기</button>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section id="channels"><div class="wrap">
+  <h2>DEVLOG CHANNELS</h2>
+  <p class="sec-lead">3D 아트, 픽셀 아트, 게임 개발일지와 데모 소식을 글로벌 5개 채널에 공개합니다.</p>
+  <div class="channels">
+    <a href="https://www.instagram.com/krovmoon/" target="_blank" rel="noopener" data-channel="instagram"><span class="name">Instagram</span><span class="desc">개발일지 릴스 · 스튜디오 아카이브</span></a>
+    <a href="https://www.youtube.com/@krovmoon" target="_blank" rel="noopener" data-channel="youtube"><span class="name">YouTube</span><span class="desc">Shorts · 개발 과정 및 트레일러</span></a>
+    <a href="https://x.com/krovmoon" target="_blank" rel="noopener" data-channel="x"><span class="name">X</span><span class="desc">실시간 개발 스냅샷 · #indiedev</span></a>
+    <a href="https://www.tiktok.com/@krovmoon" target="_blank" rel="noopener" data-channel="tiktok"><span class="name">TikTok</span><span class="desc">5~10초 게임플레이 하이라이트</span></a>
+    <a href="https://www.reddit.com/user/krovmoon/" target="_blank" rel="noopener" data-channel="reddit"><span class="name">Reddit</span><span class="desc">글로벌 플레이어 피드백 · 데모 공유</span></a>
+  </div>
+</div></section>
+
+<section class="band cta"><div class="wrap">
+  <h2>CONTACT</h2>
+  <p>퍼블리싱, 크리에이터 데모 키, 협업 및 미디어 문의는 아래 메일로 연락해 주세요.</p>
+  <a class="btn" href="mailto:krovmoon.studio@gmail.com">krovmoon.studio@gmail.com</a>
+</div></section>
+</main>
+
+<footer class="footer"><div class="wrap">
+  <span>© 2026 KROVMOON</span>
+  <nav aria-label="채널">
+    <a href="https://www.instagram.com/krovmoon/" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://x.com/krovmoon" target="_blank" rel="noopener">X</a>
+    <a href="https://www.youtube.com/@krovmoon" target="_blank" rel="noopener">YouTube</a>
+    <a href="https://www.tiktok.com/@krovmoon" target="_blank" rel="noopener">TikTok</a>
+    <a href="https://www.reddit.com/user/krovmoon/" target="_blank" rel="noopener">Reddit</a>
+  </nav>
+  <span>krovmoon.studio@gmail.com</span>
+</div></footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
